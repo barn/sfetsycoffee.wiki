@@ -38,7 +38,7 @@ With the coffee I was using (Blue Bottle espresso blend) it was coming out like 
 
 ## Aftermath
 
-Cleaning is super important, just ask the poor Berlin office. The filter basket comes apart from the portafilter, a la, ![Portafilter](wiki/images/IMG_3263.JPG), clean both those!
+Cleaning is super important, just ask the poor Berlin office. The filter basket comes apart from the portafilter, like the following. And clean them both out! ![Portafilter](wiki/images/IMG_3263.JPG)
 
 Really clean the outlet and the seal (the bit the porta filter fits in to). Otherwise you get old grounds in there and the seal leaks and causes a mess.
 
