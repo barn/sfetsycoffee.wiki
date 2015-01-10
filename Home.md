@@ -26,6 +26,8 @@ Push evenly and with purpose. There's some point between too hard and not too ha
 
 In the portafilter, in the filter basket, there's a little ridge inside. About up to there is where you want the pressed coffee to rest to.
 
+Before putting the portafilter in, it's worth hitting the hot water. This will flush out any grounds that were left by the previous user, and warm up the metal which is always useful. Just a couple of seconds should do. The water should be clear and flow easily.
+
 Then push the portafilter in, and shift it to the right, firmly. There's a lot of pressure at work here, and you want it to go through the coffee, not out the edges. If it does go out through the edges, that can mean the coffee is too tightly packed. Which is either too finer grind and/or too firmly pushed. Abort the espresso quickly so you don't backflush the plumbing.
 
 ## Espressoing
