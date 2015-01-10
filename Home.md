@@ -12,7 +12,7 @@ The most important thing is the grind/grinder. It needs to be really fine for es
 
 Then is amount of coffee/grind time. Weight wise it wants to be about 15-18 grammes. Time wise, I found about 8 seconds works but again, it could do with more tuning.
 
-I made preset 3 eight seconds. To change a preset, select it, adjust the time, then hold the same preset button for 3 seconds. Let it heap up!
+I made preset 3 run for eight seconds, which seemed to work okay. Just hit 3, so it lights up, and then hit start. To change a preset, select it, adjust the time, then hold the same preset button for 3 seconds. Let it heap up!
 
 ![Grinder](wiki/images/IMG_3262.JPG)
 
@@ -48,5 +48,5 @@ Then, once you remove the porterfilter, turn the water back on for a bit to push
 
 * Rancilio Silva guide - https://www.seattlecoffeegear.com/assets/user-manuals/rancilio/rancilio-silvia-user-manual.pdf
 * Baratza Vario manual - https://www.baratza.com/wp-content/uploads/Vario-Manual-EN-v2.1-SmallSize.pdf
-* Super nerdy video by my old company - https://www.youtube.com/watch?v=CtBqrvL0iOQ
+* Super nerdy awesome instructional video from my old company - https://www.youtube.com/watch?v=CtBqrvL0iOQ
 
