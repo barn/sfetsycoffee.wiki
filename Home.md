@@ -14,7 +14,7 @@ Then is amount of coffee/grind time. Weight wise it wants to be about 15-18 gram
 
 I made preset 3 eight seconds. To change a preset, select it, adjust the time, then hold the same preset button for 3 seconds. Let it heap up!
 
-![Grinder](images/IMG_3262.JPG)
+![Grinder](wiki/images/IMG_3262.JPG)
 
 ## Tampering
 
@@ -36,11 +36,11 @@ With the coffee I was using (Blue Bottle espresso blend) it was coming out like 
 
 ## Aftermath
 
-Cleaning is super important, just ask the poor Berlin office. The filter basket comes apart from the portafilter, a la, ![Portafilter](images/IMG_3263.JPG), clean both those!
+Cleaning is super important, just ask the poor Berlin office. The filter basket comes apart from the portafilter, a la, ![Portafilter](wiki/images/IMG_3263.JPG), clean both those!
 
 Really clean the outlet and the seal (the bit the porta filter fits in to). Otherwise you get old grounds in there and the seal leaks and causes a mess.
 
-I made an adorable little brush to do that with, until we get something proper ![Grinder](images/IMG_3260.JPG)
+I made an adorable little brush to do that with, until we get something proper ![Grinder](wiki/images/IMG_3260.JPG)
 
 Then, once you remove the porterfilter, turn the water back on for a bit to push out anything in the outlet. Remember to not overflow the drip tray underneath.
 
